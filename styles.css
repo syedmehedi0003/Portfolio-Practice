@@ -1,0 +1,303 @@
+
+.open-sans-comon {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.dark-1{
+    color: #181818;
+}
+
+.dark-2{
+    color: #474747;
+}
+
+.dark-3{
+    color: #757575;
+}
+
+.section-title{
+    text-align: center;
+    font-weight: 700;
+    font-size: 35px;
+    color: #181818;
+}
+
+header{
+    background-image: url(images/developer.png), url(images/header_bg.png);
+    background-repeat: no-repeat;
+    background-position: top left, right bottom;
+    background-color: #FFF8F3;
+}
+.header-content{
+    display: flex;
+    justify-content: space-between;
+    padding:30px 155px;
+
+}
+
+.header-content h3{
+    font-size: 45px;
+    font-weight: 800;
+    color: #181818;
+    margin: 0px;
+}
+
+.header-content ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 85px;
+}
+.header-content ul li{
+    /* text-decoration: none; */
+    list-style-type: none;
+}
+
+.header-content ul li a{
+    text-decoration: none;
+    margin-left: 50px;
+    font-size: 20px;
+    color: #474747;
+}
+
+
+.header-content  .nmae{
+    color: #FD6E0A;
+}
+
+.header-content .hire{
+    color: white;
+    background-color: #FD6E0A;
+    border-radius: 5px;
+    padding:18px 30px;
+}
+
+.bnner{
+    padding-left: 155px;
+    padding-right: 30px;
+    margin: 0px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.banner-text{
+    margin-top: 124px;
+    margin-bottom: 184px;
+}
+
+.banner-img{
+    margin-top: 0px;
+}
+
+.banner-text h4{
+    margin:0px;
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+}
+
+.banner-text h1{
+    margin: 0px;
+    font-size: 85px;
+    font-weight: 700;
+    color: #181818;
+}
+
+.banner-text p{
+     color: #757575;
+     margin: 0px;
+     font-size: 18px;
+     width: 580px;
+     margin-top: 20px;
+}
+ .CV{
+    background-color: #FD6E0A;
+    border: none;
+   padding: 15px;
+    border-radius: 5px;
+    margin-top: 21px;
+}
+
+.CV a{
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.banner-text .contact{
+    background-color: white;
+    border:  1px solid #FD6E0A;;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 21px;
+    margin-left: 20px;
+}
+.banner-text .contact a{
+    text-align: center;
+    text-decoration: none;
+    color: #FD6E0A;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+/* about styles  */
+.about{
+    margin: 130px 230px;
+    background-color: #FFF8F3;
+    padding: 130px 150px;
+    border-radius: 5px;
+    text-align: center;
+}
+.about-description{
+    font-size: 18px;
+    font-weight: 300;
+    color: #757575;
+   text-align: center;
+}
+
+.my-info{
+    display: flex;
+    justify-content: space-between;
+    align-items:first baseline;
+}
+
+.my-info .info{
+    margin-left: 2px;
+}
+
+.my-info .info p{
+    margin: 20px 0px 10px 0px;
+   font-size: 20px;
+   font-weight: 400;
+    color: #757575;
+} 
+
+.my-info .info h5{
+    margin: 0px;
+    font-size: 20px;
+    font-weight: 700;
+      color: #474747;
+}
+
+
+/* skills styles  */
+.skills{
+    padding: 0px 150px;
+    margin-top: 0px;
+}
+
+.skill-cards{
+    display: flex;
+    margin: 50px;
+}
+
+.card{
+    margin: 20px;
+    padding: 30px 20px;
+    background-color: #FFFFFF;
+    box-shadow:  0px 6px 50px #9c9a9a;
+    max-height: 377px;
+    max-width: 267px;
+}
+
+/* resume summary  */
+.resume{
+    padding: 0px 150px;
+    margin: 130px 0px;
+   
+}
+
+.resume-summary{
+    display: flex;
+}
+.resume-title{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.resume-summary > hr{
+    padding: 20px 10px;
+}
+.education-summary{
+    padding: 0px 20px;
+}
+.experience-summary{
+     padding: 0px 40px;
+}
+
+.info-title{
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 0px;
+    padding-bottom: 0px;;
+}
+.info-institute{
+    font-size: 20px;
+    font-weight: 400;
+     color: #757575;
+     margin-top: 5px;
+}
+.edu-info > p{
+    font-size: 16px;
+    color: #757575;
+}
+
+.cv-btn{
+    text-align: center;
+}
+
+/* footer style  */
+
+footer{
+    padding:100px 200px;
+    background-color: #FFF8F3;
+    display: flex;
+
+}
+.contact-me{
+    width: 50%;
+}
+
+.message{
+    width: 50%;
+    padding-left: 20px;
+}
+
+.footer-h3{
+    font-weight: 700;
+    font-size: 35px;
+    color: #181818;
+}
+.footer-icon img{
+    margin-right: 20px;
+}
+
+form input,textarea{
+    height: 60px;
+    width: 460px;
+    background-color: white;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 20px;
+    font-size: 20px;
+    padding: 0px 20px;
+}
+
+.submit{
+    background-color: #FD6E0A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 25px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
